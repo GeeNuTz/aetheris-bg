@@ -4,13 +4,24 @@ Aetheris over a purple-tinted wallpaper. Same palette, panels opaque enough for 
 
 ## Install
 
-- Desktop (Vencord/Vesktop): [`Aetheris-BG.theme.css`](https://github.com/GeeNuTz/discord-themes/releases/latest/download/Aetheris-BG.theme.css)
-- Mobile (Revenge): [`Aetheris-BG-Revenge.json`](https://github.com/GeeNuTz/discord-themes/releases/latest/download/Aetheris-BG-Revenge.json)
+- **Desktop** (Vencord / Vesktop): [Aetheris-BG.theme.css](https://raw.githubusercontent.com/GeeNuTz/aetheris-bg/main/Aetheris-BG.theme.css)
+- **Mobile** (Revenge): [Aetheris-BG-Revenge.json](https://raw.githubusercontent.com/GeeNuTz/aetheris-bg/main/Aetheris-BG-Revenge.json)
 
-## Where this lives
+Paste the raw link into your client’s theme importer, or download the file and add it locally.
 
-The build is produced and released from the [`GeeNuTz/discord-themes`](https://github.com/GeeNuTz/discord-themes) monorepo; this repository is the per-theme home so the theme has its own description, README and issue tracker.
+## Palette
 
-## Credits
+| role | colour |
+|---|---|
+| accent | `#9360f0` |
+| background | `#26125e` |
 
-Palette and structure belong to their original authors; see the monorepo README.
+**Variants:** desktop + Revenge
+
+## Source
+
+The CSS and the Revenge manifest in this repository are the published artefacts.
+
+## License
+
+See the licence of the original theme project; the built files are redistributed unchanged.
